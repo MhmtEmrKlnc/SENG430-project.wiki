@@ -12,7 +12,7 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 |-----|-----|-----|
 | Mehmet Emre Kılınç | 202111058 | QA / Documentation Lead |
 | Baran Ural Çavdar | --------- | Developer |
-| Adahan --- | --------- | UX Designer |
+| Adahan Evrensel | 202228017 | UX Designer |
 | Sinem --- | -------- | Product Owner |
 
 ---
