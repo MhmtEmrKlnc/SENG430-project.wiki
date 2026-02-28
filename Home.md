@@ -25,3 +25,4 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 - [[Jira Product Backlog]]
 - [[Figma Wireframes]]
 - [[Architecture Diagram]]
+- [[User Guide]]
