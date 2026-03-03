@@ -1,1 +1,1 @@
-Jira link: 
+Jira link: https://sinemuns.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?selectedIssue=SCRUM-20&atlOrigin=eyJpIjoiNDIxMTVkZGJiMjk2NDI4NGEwOTY1NGY2ZmU0MzAxY2YiLCJwIjoiaiJ9
