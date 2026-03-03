@@ -11,7 +11,7 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 | Name | Student Number | Role |
 |-----|-----|-----|
 | Mehmet Emre Kılınç | 202111058 | QA / Documentation Lead |
-| Baran Ural Çavdar | --------- | Developer |
+| Baran Ural Çavdar | 202228010 | Developer |
 | Adahan Evrensel | 202228017 | UX Designer |
 | Sinem Ünsal | 202228051 | Product Owner |
 
@@ -26,3 +26,5 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 - [[Figma Wireframes]]
 - [[Architecture Diagram]]
 - [[User Guide]]
+
+# Figma Link : https://www.figma.com/make/bPwWCdjK1M72ADfO7js5Hr/SaaS-Dashboard-Design?t=XYcw05jvFSSsOHQO-20&fullscreen=1&preview-route=%2Fstep-7
