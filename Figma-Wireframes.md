@@ -1,1 +1,1 @@
-Figma Wireframes Link: 
+Figma Wireframes Link: [https://www.figma.com/make/bPwWCdjK1M72ADfO7js5Hr/SaaS-Dashboard-Design?t=XYcw05jvFSSsOHQO-20&fullscreen=1&preview-route=%2Fstep-7](https://github.com/MhmtEmrKlnc/SENG430-project/wiki#figma-link--httpswwwfigmacommakebpwwcdjk1m72adfo7js5hrsaas-dashboard-designtxycw05jvfsssohqo-20fullscreen1preview-route2fstep-7)
