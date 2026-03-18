@@ -27,5 +27,6 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 - [[Architecture Diagram]]
 - [[User Guide]]
 - [[Domain Coverage Plan]]
+- [[Live Demo URL]]
 
 # Figma Link : https://www.figma.com/make/bPwWCdjK1M72ADfO7js5Hr/SaaS-Dashboard-Design?t=XYcw05jvFSSsOHQO-20&fullscreen=1&preview-route=%2Fstep-7
