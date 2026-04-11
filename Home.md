@@ -29,4 +29,6 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 - [[Domain Coverage Plan]]
 - [[Live Demo URL]]
 - [[Domain Clinical Review]]
-- [[Sprint 3 Test Report]]
+- Test Reports -> [Sprint 2](https://github.com/MhmtEmrKlnc/SENG430-project/wiki/Test-Report-%E2%80%90-Sprint-2), [Sprint 3](https://github.com/MhmtEmrKlnc/SENG430-project/wiki/Test-Report-%E2%80%90-Sprint-3), [Sprint 4 and Full Pipeline](https://github.com/MhmtEmrKlnc/SENG430-project/wiki/Test-Report-%E2%80%90-Sprint-4-and-Full-Pipeline)
+- Weekly Progress Reports -> [Sprint 2](https://github.com/MhmtEmrKlnc/SENG430-project/wiki/Progress-Report-%E2%80%90-Sprint-2), [Sprint 3](https://github.com/MhmtEmrKlnc/SENG430-project/wiki/Progress-Report-%E2%80%90-Sprint-3), [Sprint 4](https://github.com/MhmtEmrKlnc/SENG430-project/wiki/Progress-Report-%E2%80%90-Sprint-4)
+
