@@ -28,4 +28,5 @@ The ML Visualization Tool helps doctors, nurses, and other healthcare profession
 - [[User Guide]]
 - [[Domain Coverage Plan]]
 - [[Live Demo URL]]
+- [[Domain Clinical Review]]
 - [[Sprint 3 Test Report]]
