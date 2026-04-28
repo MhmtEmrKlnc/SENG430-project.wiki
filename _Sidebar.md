@@ -1,1 +1,1 @@
-- User Test - Sprint 5 -> [Consent Form](https://github.com/user-attachments/files/27182970/Sprint5_ConsentForm.pdf), [User Testing Report](https://github.com/user-attachments/files/27182991/Sprint5_UserTestingReport.pdf)
+- User Test - Sprint 5
