@@ -4,6 +4,8 @@ Welcome to the SENG430-project wiki!
 
 The ML Visualization Tool helps doctors, nurses, and other healthcare professionals understand how artificial intelligence and machine learning work in real clinical settings — without any technical background. 
 
+[Try the Tool!](https:[//seng-430-project-last-6bs63bnug-sinem-uns-projects.vercel.app/](https://seng-430-project-last.vercel.app/))
+
 ---
 
 # Team Members
